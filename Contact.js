@@ -1,0 +1,17 @@
+function Contact() {
+  return (
+    <section id="contact" className="section">
+      <h2 className="section-title">Contact Me</h2>
+
+
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  );
+}
+
+export default Contact;
